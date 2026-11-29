@@ -1,0 +1,20 @@
+{
+  "eventVersion": "1.09",
+  "eventTime": "2026-11-28T17:01:00Z",
+  "eventSource": "signin.amazonaws.com",
+  "eventName": "ConsoleLogin",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "192.0.2.20",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "test-user",
+    "accountId": "123456789012"
+  },
+  "responseElements": {
+    "ConsoleLogin": "Failure"
+  },
+  "errorMessage": "Failed authentication",
+  "additionalEventData": {
+    "MFAUsed": "No"
+  }
+}

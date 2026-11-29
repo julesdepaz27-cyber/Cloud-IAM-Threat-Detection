@@ -1,0 +1,11 @@
+{
+  "filterName": "UnauthorizedAPICalls",
+  "filterPattern": "{ ($.errorCode = \"*UnauthorizedOperation\") || ($.errorCode = \"AccessDenied*\") }",
+  "metricTransformations": [
+    {
+      "metricName": "UnauthorizedAPICalls",
+      "metricNamespace": "SecurityMonitoring",
+      "metricValue": "1"
+    }
+  ]
+}

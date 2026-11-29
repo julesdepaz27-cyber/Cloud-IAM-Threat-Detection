@@ -1,0 +1,19 @@
+{
+  "eventVersion": "1.09",
+  "eventTime": "2026-11-28T17:00:00Z",
+  "eventSource": "s3.amazonaws.com",
+  "eventName": "GetObject",
+  "awsRegion": "us-west-2",
+  "sourceIPAddress": "192.0.2.10",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "test-user",
+    "accountId": "123456789012"
+  },
+  "errorCode": "AccessDenied",
+  "errorMessage": "Access Denied",
+  "requestParameters": {
+    "bucketName": "secure-portfolio-bucket",
+    "key": "example-document.txt"
+  }
+}

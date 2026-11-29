@@ -1,0 +1,19 @@
+=== AWS Cloud Security Threat Detection ===
+
+File: failed-console-login-event.json
+Event: ConsoleLogin
+Result: ALERT: Failed console login
+
+File: iam-policy-change-event.json
+Event: AttachUserPolicy
+Result: ALERT: IAM policy change
+
+File: normal-activity-event.json
+Event: ListBuckets
+Result: NORMAL: No threat detected
+
+File: unauthorized-api-event.json
+Event: GetObject
+Result: ALERT: Unauthorized API activity
+
+=== Security Analysis Complete ===

@@ -1,0 +1,15 @@
+{
+  "eventVersion": "1.09",
+  "eventTime": "2026-11-28T17:03:00Z",
+  "eventSource": "s3.amazonaws.com",
+  "eventName": "ListBuckets",
+  "awsRegion": "us-west-2",
+  "sourceIPAddress": "192.0.2.40",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "authorized-user",
+    "accountId": "123456789012"
+  },
+  "responseElements": null,
+  "readOnly": true
+}

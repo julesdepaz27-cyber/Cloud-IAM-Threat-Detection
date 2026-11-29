@@ -1,0 +1,15 @@
+{
+  "AlarmName": "FailedConsoleLoginsAlarm",
+  "AlarmDescription": "Detect repeated failed AWS console logins",
+  "MetricName": "FailedConsoleLogins",
+  "Namespace": "SecurityMonitoring",
+  "Statistic": "Sum",
+  "Period": 300,
+  "EvaluationPeriods": 1,
+  "Threshold": 3,
+  "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+  "TreatMissingData": "notBreaching",
+  "AlarmActions": [
+    "arn:aws:sns:us-west-2:123456789012:SecurityAlerts"
+  ]
+}

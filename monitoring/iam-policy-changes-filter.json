@@ -1,0 +1,11 @@
+{
+  "filterName": "IAMPolicyChanges",
+  "filterPattern": "{ ($.eventSource = \"iam.amazonaws.com\") && (($.eventName = \"PutUserPolicy\") || ($.eventName = \"PutRolePolicy\") || ($.eventName = \"AttachUserPolicy\") || ($.eventName = \"AttachRolePolicy\") || ($.eventName = \"CreatePolicyVersion\") || ($.eventName = \"SetDefaultPolicyVersion\")) }",
+  "metricTransformations": [
+    {
+      "metricName": "IAMPolicyChanges",
+      "metricNamespace": "SecurityMonitoring",
+      "metricValue": "1"
+    }
+  ]
+}

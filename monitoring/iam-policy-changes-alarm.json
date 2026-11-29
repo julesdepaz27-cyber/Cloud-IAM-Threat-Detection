@@ -1,0 +1,15 @@
+{
+  "AlarmName": "IAMPolicyChangesAlarm",
+  "AlarmDescription": "Detect changes to AWS IAM policies",
+  "MetricName": "IAMPolicyChanges",
+  "Namespace": "SecurityMonitoring",
+  "Statistic": "Sum",
+  "Period": 300,
+  "EvaluationPeriods": 1,
+  "Threshold": 1,
+  "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+  "TreatMissingData": "notBreaching",
+  "AlarmActions": [
+    "arn:aws:sns:us-west-2:123456789012:SecurityAlerts"
+  ]
+}
